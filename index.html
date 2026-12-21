@@ -287,15 +287,9 @@
 					Knowledge Graph (KG), GraphRAG (a symbolic RAG method that uses multi-hop subgraph retrieval from a KG to ground LLM outputs), Model Context Protocol (MCP) 
 					and Mem0 (a novel memory architecture that dynamically captures, organizes, and retrieves salient information from ongoing conversations). <br />
                                         
-					- Defined “Sufficient Context”, an explicit criterion to judge if retrieved document chunks sufficiently support answering a given query. <br />
-
-                    - Proposed a novel alignment method that helps RAG models accurately recognize their knowledge boundaries and guilds them to explicitly 
-					abstain (i.e., say “I don’t know”) when neither retrieved context nor internal knowledge is sufficient, significantly enhancing honesty 
-					and reducing hallucinations. <br />
-
-                    - Introduced Trust-Score, a comprehensive metric to measure LLM’s groundedness under RAG, where model responses should be 
-					derived from retrieved documents (external memory) rather than the parametric knowledge (knowledge stored in 
-					model parameters). <br /> <br />
+					- Designed a retrieval framework by fine-tuning an LLM to determine whether a vector database contains evidence to answer a given query and explicitly abstain when 
+					evidence is insufficient. Developed an embedding-based query matching approach against precomputed query embeddings. Validated the proposed framework on public 
+					datasets. <br /> <br />
 					
 					<p> <strong>• PhD Research Assistant (CDS Department at CWRU)</strong> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 						&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
